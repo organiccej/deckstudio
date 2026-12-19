@@ -1,63 +1,120 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DECK STUDIO | 데크 설치·보수·수리·교체 (서울·인천·경기·춘천)</title>
-<meta name="description" content="방부목 데크와 합성데크 차이, 보수·수리·전체교체 기준, 서울·인천·경기·춘천 출장 견적.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DECK STUDIO | 방부목·합성데크 보수·수리·교체·설치 (서울·경기·인천·춘천·오산·안산)</title>
+<meta name="description" content="방부목 데크와 합성데크 차이, 보수·수리·전체교체·설치·복원 기준, 견적서 양식 및 사진 견적.">
+<meta name="keywords" content="데크설치, 데크부분교체, 합성데크시공, 방부목데크보수, 데크교체기준, 서울데크, 경기데크, 인천데크, 춘천데크, 오산데크, 안산데크">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://organiccej.github.io/deck-studio/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--bg:#FBFBFB;--surface:#FFFFFF;--ink:#121316;--sub:#555B64;--line:#E5E7EB;--accent:#1F7F74;--max:1160px}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,sans-serif;word-break:keep-all}
+:root{--bg:#FBFBFB;--surface:#FFFFFF;--ink:#121316;--sub:#525862;--line:#E5E7EB;--accent:#1F7F74;--max:1160px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard Variable",Pretendard,sans-serif;word-break:keep-all}
 a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;z-index:10;background:rgba(251,251,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px}
-.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:48px 0}
-.slider{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#EEF1F4}
-.slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}.slider img.active{opacity:1}
-section{padding:52px 0;border-top:1px solid var(--line)}.meta{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--accent)}
-.grid2,.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.pair img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
-@media(max-width:860px){.hero,.grid2,.grid4{grid-template-columns:1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;border:0;cursor:pointer}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:44px 0}
+.slider{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#EEF1F4;max-height:380px}
+.slider img{display:none;width:100%;height:380px;object-fit:cover}.slider img.active{display:block}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.meta{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--accent)}
+.grid2,.grid3,.grid4{display:grid;gap:18px}
+.grid2,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.pair img{width:100%;aspect-ratio:4/3;max-height:220px;object-fit:cover;border-radius:10px;background:#EAECEF}
+.list{margin:8px 0 0;padding-left:18px;color:var(--sub);font-size:14px}
+pre{white-space:pre-wrap;background:#F4F6F5;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px;margin:0}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+@media(max-width:880px){.hero,.grid2,.grid3,.grid4{grid-template-columns:1fr}.slider,.slider img{height:280px;max-height:280px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a href="./" style="font-weight:900;letter-spacing:.08em">DECK STUDIO</a>
   <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-    <a href="#criteria">기준</a><a href="#cases">4가지 시공</a><a href="deck-archive.html">아카이브 게시판</a>
-    <a class="btn" href="sms:010-8145-5425?body=%5BDECK%20STUDIO%20%EA%B2%A8%EC%A0%81%5D%201.%ED%92%88%EB%AA%A9%3A%202.%EC%82%AC%EC%9C%A0%3A%203.%EB%B3%B4%EC%88%98%2F%EA%B5%90%EC%B2%B4%3A%204.%EC%A7%80%EC%97%AD%3A">견적 바로가기</a>
+    <a href="#env">종류·차이</a><a href="#cases">4가지 사례</a><a href="board.html">기준 게시판</a><a href="deck-archive.html">아카이브</a>
+    <a class="btn" href="#quote-box">견적 바로가기</a>
   </div>
 </div></header>
+
 <main class="wrap">
   <section class="hero" style="border-top:0">
     <div>
-      <div class="meta">서울 · 인천 · 경기 · 춘천 · DECK STUDIO</div>
-      <h1 style="margin:8px 0 14px;font-size:clamp(30px,4.4vw,46px);line-height:1.15">데크 보수·수리·교체,<br>기준부터 보고 결정하세요.</h1>
-      <p style="color:var(--sub);margin:0 0 22px">방부목 데크와 합성데크의 차이, 보수·수리·전체교체 기준을 아카이브에 정리했습니다.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="deck-archive.html">스토리 아카이브 열기</a><a class="btn ghost" href="tel:010-8145-5425">010-8145-5425</a></div>
+      <div class="meta">DECK STUDIO · 마이홈 리페어 랩 / 올댓 리페어랩</div>
+      <h1 style="margin:8px 0 14px;font-size:clamp(28px,4.2vw,44px);line-height:1.18">방부목·합성데크,<br>전철거보다 상태 진단부터.</h1>
+      <p style="color:var(--sub);margin:0 0 20px">서울·경기·인천·춘천·오산·안산 데크 현장을 기준으로 보수·수리·전체교체·설치·복원 기준과 견적 양식을 정리했습니다.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="#quote-box">견적서 양식·문자</a>
+        <a class="btn ghost" href="board.html">장문 기준 게시판</a>
+        <a class="btn ghost" href="deck-archive.html">스토리 아카이브</a>
+      </div>
     </div>
-    <div class="slider" id="slider"><img class="active" src="assets/slide1.png" alt=""><img src="assets/slide2.png" alt=""><img src="assets/slide3.png" alt=""><img src="assets/slide4.png" alt=""></div>
+    <div class="slider" id="slider">
+      <img class="active" src="assets/slide1.png" alt="데크 슬라이드 1">
+      <img src="assets/slide2.png" alt="데크 슬라이드 2" loading="lazy">
+      <img src="assets/slide3.png" alt="데크 슬라이드 3" loading="lazy">
+      <img src="assets/slide4.png" alt="데크 슬라이드 4" loading="lazy">
+    </div>
   </section>
-  <section id="criteria">
-    <div class="meta">CRITERIA SUMMARY</div><h2 style="margin:4px 0 16px">보수 · 수리 · 전체교체 · 지역 출장</h2>
+
+  <section id="env">
+    <div class="meta">TYPE · DIFFERENCE · ACTION</div><h2 style="margin:4px 0 16px">방부목 데크 vs 합성데크 차이 및 상황별 대응</h2>
     <div class="grid2">
-      <div class="card"><strong>보수 &amp; 수리</strong><p style="margin:6px 0 0;color:var(--sub);font-size:14px">부분 손상·조색 매칭 우선 적용, 불필요한 전철거 지양.</p></div>
-      <div class="card"><strong>전체 교체 &amp; 출장</strong><p style="margin:6px 0 0;color:var(--sub);font-size:14px">하부 훼손 시 신설 전환 · 서울·인천·경기·춘천 출장.</p></div>
+      <article class="card"><h3>방부목 데크</h3><ul class="list"><li><strong>특징·상황:</strong> 목재 질감과 초기 비용 이점, 갈라짐·피스 들뜸·부식 발생</li><li><strong>대응:</strong> 하부 각관 확인 후 손상 판재 부분교체·오일스테인 조색</li></ul></article>
+      <article class="card"><h3>합성데크 (WPC)</h3><ul class="list"><li><strong>특징·상황:</strong> 도장 주기 감소, 온도 변화에 따른 열팽창·클립 이탈</li><li><strong>대응:</strong> 팽창 간격 재확보 후 부분교체·재고정</li></ul></article>
+      <article class="card"><h3>하부 기초 손상 현장</h3><ul class="list"><li><strong>상황:</strong> 장선 부패, 난간 흔들림, 지반 침하</li><li><strong>대응:</strong> 보수 한계 시 기초 보강 후 신규설치</li></ul></article>
+      <article class="card"><h3>상가·단지 공용 데크</h3><ul class="list"><li><strong>상황:</strong> 넓은 면적과 영업 동선 간섭</li><li><strong>대응:</strong> 구역 분할 대량 설치 및 증빙 서류 발행</li></ul></article>
     </div>
   </section>
+
   <section id="cases">
-    <div class="meta">4 CASES</div><h2 style="margin:4px 0 16px">부분교체 · 조색교체 · 신규설치 · 대량 설치</h2>
+    <div class="meta">4 CASE BREAKDOWN</div><h2 style="margin:4px 0 16px">시공 케이스 4가지 (2000×2000 축소 비교)</h2>
     <div class="grid4">
-      <div class="card"><div class="pair"><img src="assets/case1-before.jpg" alt=""><img src="assets/case1-after.jpg" alt=""></div><strong>1. 부분교체</strong></div>
-      <div class="card"><div class="pair"><img src="assets/case2-before.jpg" alt=""><img src="assets/case2-after.jpg" alt=""></div><strong>2. 조색교체</strong></div>
-      <div class="card"><div class="pair"><img src="assets/case3-before.jpg" alt=""><img src="assets/case3-after.jpg" alt=""></div><strong>3. 신규설치</strong></div>
-      <div class="card"><div class="pair"><img src="assets/case4-before.jpg" alt=""><img src="assets/case4-after.jpg" alt=""></div><strong>4. 대량 설치</strong></div>
+      <article class="card"><div class="pair"><img src="assets/case1-before.jpg" alt="부분교체 전" loading="lazy"><img src="assets/case1-after.jpg" alt="부분교체 후" loading="lazy"></div><h3>1. 부분교체</h3><p style="margin:0;color:var(--sub);font-size:14px">부식·변형 판재만 골라 교체해 철거 범위와 폐기물을 줄입니다.</p></article>
+      <article class="card"><div class="pair"><img src="assets/case2-before.jpg" alt="조색교체 전" loading="lazy"><img src="assets/case2-after.jpg" alt="조색교체 후" loading="lazy"></div><h3>2. 조색교체</h3><p style="margin:0;color:var(--sub);font-size:14px">자외선 퇴색 톤에 맞춰 스테인·자재 색감을 조율합니다.</p></article>
+      <article class="card"><div class="pair"><img src="assets/case3-before.jpg" alt="신규설치 전" loading="lazy"><img src="assets/case3-after.jpg" alt="신규설치 후" loading="lazy"></div><h3>3. 신규설치</h3><p style="margin:0;color:var(--sub);font-size:14px">하부 틀과 배수 구배를 처음부터 설계해 세팅합니다.</p></article>
+      <article class="card"><div class="pair"><img src="assets/case4-before.jpg" alt="대량 설치 전" loading="lazy"><img src="assets/case4-after.jpg" alt="대량 설치 후" loading="lazy"></div><h3>4. 대량 설치</h3><p style="margin:0;color:var(--sub);font-size:14px">다세대·상업 구간 물량을 묶어 일괄 시공합니다.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="meta">TRUST · CAUTION · CRITERIA</div><h2 style="margin:4px 0 16px">우리의 신뢰 · 타업체 차이 · 주의사항 · 기준점</h2>
+    <div class="grid2">
+      <article class="card"><h3>우리의 신뢰 &amp; 타업체 차이</h3><p style="margin:0;color:var(--sub);font-size:14px">전철거를 먼저 권하지 않고 보수·수리·교체 기준점을 비교합니다. 전·중·후 사진 대지와 전자세금계산서를 발행합니다.</p></article>
+      <article class="card"><h3>견적 시 제공해 드리는 것</h3><p style="margin:0;color:var(--sub);font-size:14px">품목, 사유, 보수/수리/교체 구분, 서울·경기·인천·춘천·오산·안산 출장 기준 1식 견적 및 추가금 발생 조건을 안내합니다.</p></article>
+      <article class="card"><h3>시공업체 선정 주의사항</h3><p style="margin:0;color:var(--sub);font-size:14px">구두 최저가보다 자재 규격, 고정 방식(피스·클립·앙카), 폐기물 처리, A/S 범위를 확인하세요.</p></article>
+      <article class="card"><h3>시공 내용 주의사항</h3><p style="margin:0;color:var(--sub);font-size:14px">기존 퇴색·습기·배수 불량에 따라 조색 오차나 하부 보강이 추가될 수 있습니다. <a href="board.html" style="color:var(--accent);font-weight:700">기준 게시판 →</a></p></article>
+    </div>
+    <div id="quote-box" class="card" style="margin-top:18px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
+        <strong>데크 견적서 양식 (복사 / 문자 전송)</strong>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn ghost" type="button" id="copy-quote">양식 복사</button>
+          <a class="btn" id="sms-quote" href="sms:010-8145-5425">문자 견적 보내기</a>
+          <a class="btn ghost" href="tel:010-8145-5425">010-8145-5425</a>
+        </div>
+      </div>
+      <pre id="quote-text">[DECK STUDIO 견적 요청]
+1. 품목: 방부목 데크 / 합성데크(WPC) / 기타
+2. 지역: 서울 / 경기 / 인천 / 춘천 / 오산 / 안산
+3. 상태·사유: 부식 / 갈라짐 / 들뜸 / 클립이탈
+4. 희망 방향: 보수 / 수리 / 교체 / 전체교체 / 진단 후 결정
+5. 증빙: 전자세금계산서 / 전후 사진대지</pre>
     </div>
   </section>
 </main>
-<script>const s=[...document.querySelectorAll('#slider img')];let i=0;setInterval(()=>{s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active')},3600);</script>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px"><span>DECK STUDIO · 010-8145-5425</span><a href="deck-archive.html">아카이브 →</a></div></footer>
+<script>
+const s=[...document.querySelectorAll('#slider img')];let i=0;setInterval(()=>{s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active')},3600);
+const txt=document.getElementById('quote-text').innerText;
+document.getElementById('sms-quote').href='sms:010-8145-5425?body='+encodeURIComponent(txt);
+document.getElementById('copy-quote').onclick=()=>navigator.clipboard?.writeText(txt);
+</script>
 </body>
 </html>
