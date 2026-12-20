@@ -1,31 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://organiccej.github.io/deck/</loc>
+    <loc>https://organiccej.github.io/deck-studio/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://organiccej.github.io/deck/deck-archive.html</loc>
+    <loc>https://organiccej.github.io/deck-studio/deck-archive.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://organiccej.github.io/deck/post-mangwoo-salon-deck-repair.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://organiccej.github.io/deck/post-seongbuk-nowon-wood-vs-composite.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://organiccej.github.io/deck/post-rotted-deck-board-risk.html</loc>
+    <loc>https://organiccej.github.io/deck-studio/post-guri-cafe-terrace-deck-repair.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
