@@ -17,7 +17,7 @@
   <meta property="og:title" content="데크 오일스테인 칠하기 전 확인할 것과 순서" />
   <meta property="og:description" content="방부목 데크에 오일스테인을 칠하기 전에 썩은 판, 솟은 나사, 물기를 확인하는 방법과 칠하는 순서, 얼룩과 끈적임이 생기는 이유를 정리했습니다." />
   <meta property="og:url" content="https://organiccej.github.io/deckstudio/post-deck-oil-stain-before-painting.html" />
-  <meta property="og:image" content="https://organiccej.github.io/deckstudio/assets/guri-cafe-deck-after.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/deckstudio/assets/hook-post-deck-oil-stain-before-painting-og.jpg?v=1226" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -29,7 +29,7 @@
       "@type": "BlogPosting",
       "headline": "데크 오일스테인 칠하기 전, 칠보다 먼저 고칠 곳",
       "description": "방부목 데크에 오일스테인을 칠하기 전에 썩은 판, 솟은 나사, 물기를 확인하는 방법과 칠하는 순서, 얼룩과 끈적임이 생기는 이유를 정리했습니다.",
-      "image": "https://organiccej.github.io/deckstudio/assets/guri-cafe-deck-after.jpg",
+      "image": "https://organiccej.github.io/deckstudio/assets/hook-post-deck-oil-stain-before-painting-og.jpg?v=1226",
       "datePublished": "2026-12-26",
       "dateModified": "2026-12-26",
       "author": {
@@ -713,6 +713,47 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .showcase-card { aspect-ratio: 5 / 4 !important; height: auto !important; min-height: 0 !important; max-height: none !important; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    .work-grid:has(> .work-card:nth-child(3)) { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .work-grid:has(> .work-card:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-img-box { height: 190px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body { padding: 16px 18px 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body h3 { font-size: 1.08rem; line-height: 1.4; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body p { font-size: 0.95rem; }
+    .work-grid:has(> .work-card:nth-child(8):last-child) { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    @media (max-width: 1000px) { .work-grid.work-grid.work-grid:has(> .work-card) { grid-template-columns: 1fr 1fr; gap: 16px; } }
+    @media (max-width: 680px) {
+      .work-grid.work-grid.work-grid:has(> .work-card) { gap: 12px; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box { height: 118px; }
+      .work-grid.work-grid:has(> .work-card) .work-card { border-radius: 16px; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) .work-img-box { height: 180px; }
+      .work-grid.work-grid:has(> .work-card) .work-body { padding: 12px 12px 14px; }
+      .work-grid.work-grid:has(> .work-card) .work-body h3 { font-size: 1rem; line-height: 1.4; margin: 2px 0 0; }
+      .work-grid.work-grid:has(> .work-card) .work-meta { font-size: 0.85rem; margin: 0; }
+      .work-grid.work-grid:has(> .work-card) .work-body p, .work-grid.work-grid:has(> .work-card) .work-more { display: none; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box span { top: 8px; left: 8px; padding: 3px 8px; font-size: 0.75rem; }
+      .board-list { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
+      .board-list .board-item:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .board-list .board-title { font-size: 0.98rem; } .board-list .board-item:first-child:nth-last-child(odd) .board-title { font-size: 1.12rem; }
+      .board-list .board-link > div { margin-top: 10px; }
+      .board-card { padding: 22px 14px; } .hook { border-radius: 14px; }
+    }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -731,6 +772,7 @@
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">데크 수리</a> &gt; <a href="deckstudio-archive.html">데크 글</a></nav>
       <h1>데크 오일스테인 칠하기 전, 칠보다 먼저 고칠 곳</h1>
       <p class="date"><time datetime="2026-12-26">2026.12.26</time> 작성</p>
+      <figure class="hook-fig"><span class="hook"><img src="assets/hook-post-deck-oil-stain-before-painting.jpg" alt="데크 오일스테인 데크 그냥 칠해도 될까?" fetchpriority="high" /><video data-src="assets/hook-post-deck-oil-stain-before-painting.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></figure>
       <p class="answer">오일스테인은 나무를 보호하는 칠이지 썩은 곳을 고치는 재료가 아닙니다. 물렁한 판과 솟은 나사를 먼저 고치고, 나무가 속까지 마른 뒤에 얇게 발라야 얼룩과 끈적임이 덜합니다.</p>
       <figure><svg viewBox="0 0 620 250" role="img" aria-label="칠하기 전 확인할 세 곳. 썩은 판, 솟은 나사, 물기" font-family="Pretendard, sans-serif"><rect width="620" height="250" fill="#ECF2EF"/><rect x="25" y="80" width="170" height="30" rx="3" fill="#5B4630"/><rect x="25" y="118" width="170" height="30" rx="3" fill="#B98A57"/><rect x="225" y="80" width="170" height="30" rx="3" fill="#B98A57"/><rect x="225" y="118" width="170" height="30" rx="3" fill="#B98A57"/><rect x="425" y="80" width="170" height="30" rx="3" fill="#B98A57"/><rect x="425" y="118" width="170" height="30" rx="3" fill="#B98A57"/><path d="M60 86l18 16 14-12 20 14" stroke="#F2EBDD" stroke-width="3" fill="none"/><rect x="298" y="58" width="24" height="8" rx="3" fill="#18181B"/><rect x="306" y="66" width="8" height="30" fill="#18181B"/><path d="M490 78c-9-14-9-20 0-30c9 10 9 16 0 30ZM530 78c-9-14-9-20 0-30c9 10 9 16 0 30Z" fill="#3E7CA6"/><text x="110" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#18181B">썩은 판</text><text x="110" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#18181B">바꾸기</text><text x="310" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#18181B">솟은 나사</text><text x="310" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#18181B">다시 고정</text><text x="510" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#18181B">물기</text><text x="510" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#18181B">말리기</text></svg><figcaption>이해를 돕는 그림. 세 가지를 끝내고 나서 칠합니다</figcaption></figure>
       <h2>칠하기 전에 확인할 3가지</h2>      <div class="table-wrap"><table style="min-width: 0;"><thead><tr><th scope="col">확인할 곳</th><th scope="col">방법</th><th scope="col">문제가 있으면</th></tr></thead><tbody><tr><td>썩은 판</td><td>드라이버 끝으로 눌러 보기</td><td>그 판부터 교체</td></tr><tr><td>솟은 나사</td><td>발바닥 대신 손으로 훑어보기</td><td>자리를 옮겨 다시 고정</td></tr><tr><td>물기</td><td>물을 몇 방울 떨어뜨려 보기</td><td>스며들지 않으면 더 말리거나 표면 갈기</td></tr></tbody></table></div>      <p style="margin-top: 14px;">물방울이 바로 스며들면 칠이 먹을 상태입니다. 방울째 그대로 있으면 나무가 젖어 있거나 예전 칠이 남아 있는 것입니다.</p>      <h2>칠하는 순서</h2>      <ol><li>낙엽과 흙을 쓸고 물때를 닦습니다. 씻었다면 며칠 말립니다.</li><li>거친 곳을 나뭇결 방향으로 갈고 가루를 털어 냅니다.</li><li>구석에 조금 발라 색을 확인합니다. 같은 색도 나무에 따라 다르게 보입니다.</li><li>나뭇결을 따라 얇게 바르고, 스며들지 않고 남은 것은 닦아 냅니다.</li><li>두 번째 칠은 제품에 적힌 시간이 지난 뒤에 합니다.</li></ol>      <h2>얼룩지거나 끈적거리는 이유</h2>      <ul><li>한 번에 두껍게 발라 나무가 다 먹지 못했습니다.</li><li>덜 마른 나무에 발라 칠이 겉돌았습니다.</li><li>햇볕이 강할 때 발라 겉만 먼저 말랐습니다.</li><li>예전에 바른 칠과 종류가 맞지 않았습니다.</li></ul>      <h2>안전하게 쓰려면</h2>      <p style="margin-top: 14px;">오일스테인을 닦은 헝겊은 뭉쳐 두면 저절로 열이 나 불이 붙을 수 있습니다. 펼쳐서 밖에서 말리거나 물에 적셔 버리세요. 비 오는 날이나 기온이 낮은 날은 피하고, 칠할 수 있는 온도는 제품 설명을 따릅니다.</p>
@@ -753,5 +795,20 @@
     <p class="others" style="margin: 14px 0 0;">올댓 리페어의 다른 작업<br /><a href="https://organiccej.github.io/marble/">타일 보수</a> <a href="https://organiccej.github.io/doorlock/">도어락·비디오폰</a> <a href="https://organiccej.github.io/">볼라드·주차 안전바</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-7724-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>
